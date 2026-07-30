@@ -1,4 +1,4 @@
-# OULAD Image Captioning VLM (Transformer)
+# kaggle Image Captioning VLM (Transformer)
 
 ## Setup
 1. Extract `train_images.zip` -> `./train_images/`
